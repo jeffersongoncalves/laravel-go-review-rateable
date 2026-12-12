@@ -1,5 +1,9 @@
 # Laravel Go Review Rateable
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-review-rateable?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-review-rateable/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-review-rateable/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-review-rateable/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-review-rateable?style=flat-square)](LICENSE.md)
+
 Reviews with ratings on several criteria for any model of a [Laravel for Go](https://go.laravel.com) app: a review with a text, a department, a recommendation and an approval flag, one rating per criterion, and averages per criterion, department or overall.
 
 Go take on [codebyray/laravel-review-rateable](https://github.com/codebyray/laravel-review-rateable). Go has no model classes, so the reviewed model is a `Subject`: its table and its id. The table is the morph type stored in `reviews.reviewable_type`.
